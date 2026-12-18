@@ -22,3 +22,14 @@ html{overflow-y:scroll;scrollbar-gutter:stable;}
 
 /* Visible keyboard focus, including the active page. */
 .archive-header .archive-link:focus-visible,.archive-header .back:focus-visible{outline:2px solid currentColor!important;outline-offset:2px!important;}
+
+/* Instagram nav hint is presentation-only. Every AI request still requires server authorization. */
+html:not(.instagram-nav-admin) .archive-header .instagram-admin-only{display:none!important}
+@media(min-width:1101px){
+ html.instagram-nav-admin .archive-header .archive-nav{grid-template-columns:118px 142px 8px 120px 8px 112px 8px 158px 8px 158px 8px 130px!important;width:1048px!important}
+}
+@media(min-width:1101px) and (max-width:1250px){
+ html.instagram-nav-admin .archive-header .archive-nav{display:flex!important;flex-wrap:wrap!important;width:auto!important;height:auto!important}
+ html.instagram-nav-admin .archive-header .archive-nav .archive-link{width:auto!important}
+ html.instagram-nav-admin .archive-header{height:auto!important}
+}

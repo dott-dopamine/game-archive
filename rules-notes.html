@@ -9,7 +9,8 @@
 <link rel="prefetch" href="games.html">
 <link rel="prefetch" href="pandemic-legacy-s1.html">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="archive-header.css">
+<script>(function(){const key='dott_shelf_session_v123';function show(){let cached;try{cached=JSON.parse(localStorage.getItem(key)||'null')}catch{}document.documentElement.classList.toggle('instagram-nav-admin',!!cached?.session&&cached.instagramNavAdmin===true)}show();window.addEventListener('storage',e=>{if(e.key===key||e.key===null)show()});window.addEventListener('pageshow',show)})();</script>
+<link rel="stylesheet" href="archive-header.css?v=20261218-nav3">
 <style>
 /* 잔룰 팝업 클래스는 공용 style.css의 .modal과 충돌하지 않도록 rule-dialog로 분리 */
 html,body{background:#f7f8f9!important}
@@ -55,7 +56,7 @@ body.rule-modal-open{overflow:hidden}
 <body>
 <div class="rules-wrap">
   <div class="rules-top archive-header">
-    <nav class="archive-nav" aria-label="게임 아카이브"><span class="archive-kicker">GAME ARCHIVE</span><a class="archive-link" href="games.html">보드게임 서고 <span>📚</span></a><span class="archive-divider">|</span><a class="archive-link" href="play-log.html">플레이 로그 <span>📅</span></a><span class="archive-divider">|</span><a class="archive-link active" aria-current="page" href="rules-notes.html">잔룰 노트 <span>📝</span></a><span class="archive-divider">|</span><a class="archive-link" href="pandemic-legacy-s1.html">팬데믹 S1 로그 <span>🔒</span></a><span class="archive-divider">|</span><a class="archive-link" href="pandemic-legacy-s2.html">팬데믹 S2 로그 <span>🔒</span></a></nav>
+    <nav class="archive-nav" aria-label="게임 아카이브"><span class="archive-kicker">GAME ARCHIVE</span><a class="archive-link" href="games.html">보드게임 서고 <span>📚</span></a><span class="archive-divider">|</span><a class="archive-link" href="play-log.html">플레이 로그 <span>📅</span></a><span class="archive-divider">|</span><a class="archive-link active" aria-current="page" href="rules-notes.html">잔룰 노트 <span>📝</span></a><span class="archive-divider">|</span><a class="archive-link" href="pandemic-legacy-s1.html">팬데믹 S1 로그 <span>🔒</span></a><span class="archive-divider">|</span><a class="archive-link" href="pandemic-legacy-s2.html">팬데믹 S2 로그 <span>🔒</span></a><span class="archive-divider instagram-admin-only">|</span><a class="archive-link instagram-admin-only" href="instagram-ai.html">인스타 AI <span>📸</span></a></nav>
     <a class="back" href="games.html">← HOME</a>
   </div>
 
@@ -88,7 +89,7 @@ body.rule-modal-open{overflow:hidden}
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="instagram-nav.js?v=1"></script>
+<script src="instagram-nav.js?v=20261218-nav3"></script>
 <script>
 const db=supabase.createClient('https://yqvjgalmjrydfygtozgo.supabase.co','sb_publishable_8K_sITH95Nkikw8-tdyDwQ_-JFzo94Z');
 const $=s=>document.querySelector(s);
