@@ -3,7 +3,7 @@
 const nav=document.querySelector('.archive-nav');if(!nav||!window.supabase)return;
 const KEY='dott_shelf_session_v123';
 const archiveConfig={url:"https://yqvjgalmjrydfygtozgo.supabase.co",publishableKey:"sb_publishable_8K_sITH95Nkikw8-tdyDwQ_-JFzo94Z"};
-const archive=supabase.createClient(archiveConfig.url,archiveConfig.publishableKey,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}});
+const archive=supabase.createClient(archiveConfig.url,archiveConfig.publishableKey,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false,storageKey:'game-archive-instagram-nav-readonly'}});
 const css=document.createElement('style');
 css.textContent=`.archive-header .archive-nav.instagram-enabled{grid-template-columns:118px 142px 8px 120px 8px 112px 8px 158px 8px 158px 8px 130px!important;width:1048px!important}
 @media(min-width:1101px) and (max-width:1250px){.archive-header .archive-nav.instagram-enabled{display:flex!important;flex-wrap:wrap!important;width:auto!important;height:auto!important}.archive-header .archive-nav.instagram-enabled .archive-link{width:auto!important}.archive-header:has(.instagram-enabled){height:auto!important}}
@@ -22,5 +22,5 @@ async function check(){const n=++epoch;let session;try{session=JSON.parse(localS
  try{const {data,error}=await archive.rpc('dott_shelf_me',{p_session:session});if(n!==epoch)return;apply(!error&&data?.ok&&data?.is_admin===true)}catch{if(n===epoch)apply(false)}
 }
 window.addEventListener('storage',e=>{if(e.key===KEY)check()});
-if(!/\/(?:index|games)\.html$/.test(location.pathname)&&!location.pathname.endsWith('/game-archive/'))void check();
+void check();
 })();
